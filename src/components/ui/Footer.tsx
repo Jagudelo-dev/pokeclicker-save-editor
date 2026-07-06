@@ -19,7 +19,7 @@ const Footer: React.FC = () => {
           </a>
           <span>|</span>
           <a
-            href="https://github.com/TU_USUARIO/pokeclicker-save-editor"
+            href="https://github.com/Jagudelo-dev/pokeclicker-save-editor"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-blue-500 transition-colors"
